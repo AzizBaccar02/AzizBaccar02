@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://azizbaccar02.github.io"><img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/mohamed-aziz-baccar/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:azizbaccar79@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-1F3A5F?style=for-the-badge" alt="Email"></a>
 </p>
@@ -27,7 +28,7 @@ I started in full-stack development, so I know how applications produce data. No
 |---|---|---|
 | **Sales Data Warehouse**<br>*In progress* | BI pipeline designed to answer 5 business questions on products, channels, regions, seasonality and growth | SQL Server, SSIS, Power BI |
 | **Sales Data Warehouse with Talend**<br>*Nov 2026* | Star schema with 1 fact table and 4 dimensions, loaded from CSV files by 5 Talend jobs | SQL Server, Talend, SQL |
-| **[JobMatch](https://github.com/AzizBaccar02/JobMatch)**<br>*Feb – May 2026* | Mobile app that connects clients with service providers and recommends the most relevant offers. Final-year project, graded *Très Bien* | Flutter, Django, PostgreSQL |
+| **[JobMatch](https://github.com/AzizBaccar02/JobMatch)**<br>*Jan – May 2026* | Mobile app that connects clients with service providers and recommends the most relevant offers. Final-year project, graded *Très Bien* | Flutter, Django, PostgreSQL |
 | **[CleanText](https://github.com/AzizBaccar02/CleanText)**<br>*Dec 2025* | Chat app where a machine learning model flags toxic messages and an admin dashboard tracks the toxicity rate | Angular, Spring Boot, scikit-learn, PostgreSQL |
 
 ### Skills
